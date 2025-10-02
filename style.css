@@ -1,0 +1,15 @@
+h1{
+  font-family: san-serif;
+  font-size: 188px;
+  color: darkblue;
+}
+ul{
+  display:inline-flex;
+  column-gap:196px;
+  list-style: none;
+  font-size: 85px;
+  color:#193;
+}
+body {
+  background-color: #464;
+}

@@ -1,0 +1,15 @@
+h1{
+	font-family: fantasy;
+	font-size: 173px;
+	color: darkblue;
+}
+ul{
+	display:inline-flex;
+	column-gap:149px;
+	list-style: none;
+	font-size: 69px;
+	color:#178;
+}
+body {
+	background-color: #494;
+}
